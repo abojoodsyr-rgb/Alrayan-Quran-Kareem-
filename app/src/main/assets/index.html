@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <meta name="theme-color" content="#123f35">
+  <title>الريان - القرآن الكريم</title>
+  <style>
+    :root{--bg:#f4f6f1;--surface:#fff;--ink:#17372f;--muted:#738079;--primary:#176b54;--primary2:#123f35;--pale:#eaf1ec;--gold:#c69b4b;--line:#e3e8e2;--shadow:0 8px 28px rgba(27,72,59,.07)}
+    *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif}.screen{display:none}.screen.active{display:block}.topbar{height:82px;padding:18px 20px 12px;display:flex;align-items:center;justify-content:space-between;background:var(--primary2);color:white;border-radius:0 0 26px 26px}.brand{display:flex;align-items:center;gap:10px}.mark{width:42px;height:42px;border:1px solid rgba(255,255,255,.35);border-radius:14px;display:grid;place-items:center;color:#e8c98a;font-size:20px}.brand h1{font-size:17px;margin:0 0 3px}.brand small{font-size:11px;color:#bed1ca}.iconbtn{border:0;width:42px;height:42px;border-radius:14px;background:rgba(255,255,255,.12);color:white;font-size:18px}.wrap{max-width:760px;margin:auto;padding:14px 16px 35px}.hero{margin:-1px 0 14px;padding:18px;border-radius:18px;background:linear-gradient(135deg,#fdfdfb,#edf3ef);border:1px solid var(--line);box-shadow:var(--shadow)}.hero h2{margin:0 0 5px;font-size:21px}.hero p{margin:0;color:var(--muted);font-size:12px}.search{display:flex;gap:8px;margin-top:15px}.search input{width:100%;border:1px solid var(--line);background:white;border-radius:13px;padding:12px 14px;font-size:14px;outline:none}.search button{border:0;background:var(--primary);color:white;border-radius:13px;padding:0 16px}.continue{margin-top:12px;width:100%;border:0;background:var(--primary);color:white;padding:14px 16px;border-radius:16px;display:flex;align-items:center;justify-content:space-between}.continue div{text-align:right}.continue small{display:block;margin-top:4px;opacity:.78}.sectionTitle{display:flex;justify-content:space-between;align-items:center;margin:18px 3px 10px;font-weight:bold}.sectionTitle small{color:var(--muted);font-weight:normal}.surah{display:flex;align-items:center;gap:12px;width:100%;border:1px solid var(--line);background:var(--surface);padding:12px;border-radius:16px;margin-bottom:9px;color:var(--ink);text-align:right}.num{width:40px;height:40px;border-radius:12px;background:var(--pale);color:var(--primary);display:grid;place-items:center;font-size:13px;font-weight:bold}.surahText{flex:1}.sname{font-weight:bold}.meta{font-size:11px;color:var(--muted);margin-top:5px}.arrow{color:var(--gold);font-size:22px}.status{text-align:center;color:var(--muted);font-size:12px;padding:25px 8px}.readerTop{padding:14px 16px 10px}.backrow{display:flex;align-items:center;justify-content:space-between}.backrow button{border:0;background:var(--pale);color:var(--primary);padding:9px 12px;border-radius:10px}.surahTitle{text-align:center;background:linear-gradient(135deg,#eaf1ec,#f8faf7);border:1px solid var(--line);padding:18px;border-radius:18px;margin:12px 0}.surahTitle h2{margin:0 0 5px}.bism{font-size:21px;padding:11px 0 5px}.controls{display:flex;gap:7px;margin:10px 0}.controls button{flex:1;border:0;border-radius:11px;padding:10px;background:var(--primary);color:white}.controls .soft{background:var(--pale);color:var(--primary)}.ayahs{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:12px 14px}.ayah{font-family:'Noto Naskh Arabic','Amiri',serif;font-size:25px;line-height:2.15;text-align:justify;border-bottom:1px solid var(--line);padding:10px 1px}.ayah:last-child{border:0}.ayaNum{display:inline-grid;place-items:center;width:27px;height:27px;border:1px solid var(--gold);border-radius:50%;font:11px Tahoma;color:#987233;margin:0 5px}.audioBox{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:13px;margin:10px 0}.audioBox select{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px;margin:8px 0;background:white}.audioBox audio{width:100%;height:42px}.settingsHeader{display:flex;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid var(--line);background:white}.settingsHeader h2{font-size:18px;margin:0}.settingsHeader button{border:0;background:var(--pale);color:var(--primary);border-radius:10px;padding:9px 12px}.settingGroup{margin:12px 0;background:var(--surface);border:1px solid var(--line);border-radius:18px;overflow:hidden}.settingGroup h3{margin:0;padding:13px 15px;font-size:13px;color:var(--muted);background:#fafbf8}.setting{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 15px;border-top:1px solid var(--line)}.setting:first-of-type{border-top:0}.settingLabel{font-size:14px}.settingLabel small{display:block;margin-top:4px;color:var(--muted)}select.settingSelect{min-width:150px;border:1px solid var(--line);border-radius:10px;padding:8px;background:white;color:var(--ink)}.seg{display:flex;background:var(--pale);border-radius:10px;padding:3px}.seg button{border:0;background:transparent;color:var(--muted);padding:7px 9px;border-radius:8px}.seg button.active{background:white;color:var(--primary);box-shadow:0 2px 8px rgba(0,0,0,.06)}.danger{border:0;width:100%;background:#fff3f1;color:#a44a3d;border-radius:12px;padding:12px}.foot{text-align:center;color:var(--muted);font-size:11px;line-height:1.8;margin-top:18px}.foot a{color:var(--primary)}button{cursor:pointer}
+    body.dark{--bg:#101917;--surface:#172420;--ink:#edf5f1;--muted:#9caaa4;--primary:#5db09a;--primary2:#15352d;--pale:#21382f;--line:#294038}.dark .hero{background:linear-gradient(135deg,#172420,#1d2d28)}.dark .surahTitle{background:linear-gradient(135deg,#1c332c,#172420)}.dark .settingsHeader,.dark .settingGroup h3,.dark .seg button.active,.dark .search input,.dark .audioBox select,.dark select.settingSelect{background:#172420;color:var(--ink)}.dark .settingGroup h3{background:#1a2a25}.dark .danger{background:#392421}
+  </style>
+</head>
+<body>
+  <section class="screen active" id="homeScreen">
+    <header class="topbar"><div class="brand"><div class="mark">﴾</div><div><h1>الريان</h1><small>القرآن الكريم</small></div></div><button class="iconbtn" onclick="openSettings()" aria-label="الإعدادات">⚙</button></header>
+    <main class="wrap">
+      <div class="hero"><h2>آية تهدأ بها النفس</h2><p>تلاوة وقراءة • رفيقك في كل وقت</p><div class="search"><input id="search" placeholder="ابحث عن سورة..." oninput="renderList()"><button onclick="loadData()">تحديث</button></div></div>
+      <button class="continue" onclick="resume()"><div><b>متابعة القراءة</b><small id="lastRead">ابدأ رحلتك مع القرآن</small></div><span>‹</span></button>
+      <div class="sectionTitle"><span>سور القرآن الكريم</span><small>114 سورة</small></div>
+      <div id="surahList" class="status">جارٍ تحميل فهرس القرآن...</div>
+      <div class="foot">نص القرآن الكريم من مشروع تنزيل Tanzil<br><a href="https://tanzil.net" target="_blank">tanzil.net</a></div>
+    </main>
+  </section>
+
+  <section class="screen" id="readerScreen">
+    <main class="wrap readerTop">
+      <div class="backrow"><button onclick="goHome()">→ السور</button><b id="readerName">القرآن الكريم</b><span></span></div>
+      <div class="surahTitle"><h2 id="surahName"></h2><div id="surahInfo" class="meta"></div><div class="bism" id="bism">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</div></div>
+      <div class="controls"><button class="soft" onclick="changeFont(-2)">A− تصغير</button><button class="soft" onclick="changeFont(2)">A+ تكبير</button><button onclick="toggleBookmark()">☆ حفظ الموضع</button></div>
+      <div class="audioBox"><b>🎧 التلاوة الصوتية</b><select id="reciter"></select><audio id="player" controls preload="none"></audio><div class="controls"><button onclick="playSurah()">▶ تشغيل السورة</button><button class="soft" onclick="downloadCurrent()">⬇ تحميل الآية</button></div><div class="meta">تحتاج التلاوة إلى اتصال بالإنترنت.</div></div>
+      <div class="ayahs" id="ayahs"></div>
+      <div class="controls"><button onclick="prevSurah()">السورة السابقة</button><button onclick="nextSurah()">السورة التالية</button></div>
+    </main>
+  </section>
+
+  <section class="screen" id="settingsScreen">
+    <header class="settingsHeader"><button onclick="closeSettings()">← رجوع</button><h2>الإعدادات</h2></header>
+    <main class="wrap">
+      <div class="settingGroup"><h3>المظهر والقراءة</h3><div class="setting"><div class="settingLabel">الوضع <small>اختر مظهر التطبيق</small></div><div class="seg" id="themeSeg"><button data-theme="light" onclick="setTheme('light')">فاتح</button><button data-theme="dark" onclick="setTheme('dark')">داكن</button></div></div><div class="setting"><div class="settingLabel">حجم الخط <small>يظهر في صفحات السور</small></div><div class="seg"><button onclick="changeFont(-2)">A−</button><button id="fontValue">25</button><button onclick="changeFont(2)">A+</button></div></div></div>
+      <div class="settingGroup"><h3>التلاوة</h3><div class="setting"><div class="settingLabel">القارئ الافتراضي</div><select class="settingSelect" id="defaultReciter" onchange="setDefaultReciter(this.value)"></select></div></div>
+      <div class="settingGroup"><h3>البيانات</h3><div class="setting"><div class="settingLabel">المصـحف المحفوظ <small>يُحفظ بعد التحميل لأول مرة</small></div><button class="danger" onclick="clearQuranCache()">مسح التخزين</button></div><div class="setting"><div class="settingLabel">الموضع المحفوظ</div><button class="danger" onclick="clearBookmark()">حذف الموضع</button></div></div>
+      <div class="foot">الريان - القرآن الكريم<br>الإصدار 1.1.0</div>
+    </main>
+  </section>
+
+  <script>
+    const API='https://api.alquran.cloud/v1';
+    const reciters=[
+      ['ar.alafasy','مشاري العفاسي'],['ar.abdurrahmaansudais','عبدالرحمن السديس'],
+      ['ar.husary','محمود خليل الحصري'],['ar.minshawi','محمد صديق المنشاوي']
+    ];
+    let surahs=[],allData=null,current=1,audioQueue=[],audioIndex=0;
+    const prefs=JSON.parse(localStorage.getItem('rayan_prefs')||'{}');
+    let fontSize=Number(prefs.fontSize||25);
+    const $=id=>document.getElementById(id);
+    function savePrefs(){localStorage.setItem('rayan_prefs',JSON.stringify({...prefs,fontSize,theme:prefs.theme||'light',reciter:prefs.reciter||reciters[0][0]}))}
+    function applyPrefs(){document.body.classList.toggle('dark',(prefs.theme||'light')==='dark');document.querySelectorAll('#themeSeg button').forEach(b=>b.classList.toggle('active',b.dataset.theme=== (prefs.theme||'light')));if($('fontValue'))$('fontValue').textContent=fontSize;}
+    function setupReciters(){['reciter','defaultReciter'].forEach(id=>{$(id).innerHTML=reciters.map(r=>`<option value="${r[0]}">${r[1]}</option>`).join('')});$('reciter').value=prefs.reciter||reciters[0][0];$('defaultReciter').value=prefs.reciter||reciters[0][0];}
+    function openSettings(){showScreen('settingsScreen');applyPrefs();}
+    function closeSettings(){showScreen('homeScreen')}
+    function showScreen(id){document.querySelectorAll('.screen').forEach(s=>s.classList.remove('active'));$(id).classList.add('active');window.scrollTo(0,0)}
+    function setTheme(theme){prefs.theme=theme;savePrefs();applyPrefs()}
+    function setDefaultReciter(value){prefs.reciter=value;savePrefs();$('reciter').value=value}
+    async function loadData(){ $('surahList').textContent='جارٍ جلب بيانات القرآن...';try{let cached=localStorage.getItem('rayan_quran_v1');if(cached){allData=JSON.parse(cached);surahs=allData.data.surahs;renderList();return}let r=await fetch(API+'/quran/quran-uthmani');if(!r.ok)throw Error('network');allData=await r.json();if(!allData.data||allData.data.surahs.length!==114)throw Error('data');localStorage.setItem('rayan_quran_v1',JSON.stringify(allData));surahs=allData.data.surahs;renderList()}catch(e){$('surahList').innerHTML='تعذر تحميل بيانات المصحف. تحقق من الإنترنت ثم اضغط تحديث.<br><small>بعد التحميل الأول تُحفظ البيانات على الجهاز للقراءة دون اتصال.</small>'}}
+    function renderList(){if(!surahs.length)return;let q=$('search').value.trim();let list=surahs.filter(s=>!q||s.name.includes(q)||s.englishName.toLowerCase().includes(q.toLowerCase())||String(s.number)===q);$('surahList').innerHTML=list.map(s=>`<button class="surah" onclick="openSurah(${s.number})"><div class="num">${s.number}</div><div class="surahText"><div class="sname">${s.name}</div><div class="meta">${s.revelationType==='Meccan'?'مكية':'مدنية'} • ${s.numberOfAyahs} آية</div></div><div class="arrow">‹</div></button>`).join('')||'<div class="status">لا توجد نتائج</div>'}
+    function openSurah(n){current=n;let s=surahs[n-1];showScreen('readerScreen');$('surahName').textContent=s.name;$('readerName').textContent=s.name;$('surahInfo').textContent=(s.revelationType==='Meccan'?'مكية':'مدنية')+' • '+s.numberOfAyahs+' آية';$('bism').style.display=n===1||n===9?'none':'block';$('ayahs').innerHTML=s.ayahs.map(a=>`<div class="ayah">${a.text} <span class="ayaNum">${a.numberInSurah}</span></div>`).join('');document.querySelectorAll('.ayah').forEach(e=>e.style.fontSize=fontSize+'px');localStorage.setItem('rayan_last',JSON.stringify({surah:n,ayah:1}));$('lastRead').textContent='آخر قراءة: '+s.name}
+    function goHome(){showScreen('homeScreen');$('player').pause()}
+    function resume(){let x=JSON.parse(localStorage.getItem('rayan_last')||'{"surah":1}');openSurah(x.surah||1)}
+    function changeFont(d){fontSize=Math.max(18,Math.min(38,fontSize+d));prefs.fontSize=fontSize;savePrefs();document.querySelectorAll('.ayah').forEach(e=>e.style.fontSize=fontSize+'px');if($('fontValue'))$('fontValue').textContent=fontSize}
+    function toggleBookmark(){localStorage.setItem('rayan_bookmark',JSON.stringify({surah:current,at:Date.now()}));alert('تم حفظ السورة في مواضعك المحفوظة')}
+    async function playSurah(){try{$('player').pause();$('player').src='';let r=await fetch(`${API}/surah/${current}/${$('reciter').value}`);let j=await r.json();audioQueue=j.data.ayahs.map(a=>a.audio);audioIndex=0;playQueueItem()}catch(e){alert('تعذر تشغيل التلاوة. تحقق من الاتصال بالإنترنت.')}}
+    function playQueueItem(){if(audioIndex>=audioQueue.length)return;$('player').src=audioQueue[audioIndex];$('player').play().catch(()=>{})}
+    $('player').addEventListener('ended',()=>{audioIndex++;playQueueItem()});
+    $('reciter').addEventListener('change',()=>{prefs.reciter=$('reciter').value;savePrefs();$('defaultReciter').value=prefs.reciter});
+    function downloadCurrent(){if(!audioQueue.length){playSurah();return}let a=document.createElement('a');a.href=audioQueue[audioIndex]||audioQueue[0];a.download=`AlRayan-Surah-${current}-Ayah-${audioIndex+1}.mp3`;a.target='_blank';document.body.appendChild(a);a.click();a.remove()}
+    function prevSurah(){if(current>1)openSurah(current-1)}
+    function nextSurah(){if(current<114)openSurah(current+1)}
+    function clearQuranCache(){if(confirm('هل تريد مسح المصحف المحفوظ؟')){localStorage.removeItem('rayan_quran_v1');surahs=[];allData=null;$('surahList').textContent='تم مسح التخزين. استخدم تحديث لتنزيل المصحف من جديد.'}}
+    function clearBookmark(){localStorage.removeItem('rayan_bookmark');localStorage.removeItem('rayan_last');$('lastRead').textContent='ابدأ رحلتك مع القرآن';alert('تم حذف الموضع المحفوظ')}
+    setupReciters();applyPrefs();savePrefs();loadData();
+  </script>
+</body>
+</html>

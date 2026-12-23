@@ -12,6 +12,7 @@ You can also build locally with JDK 17, Android SDK 35 and Gradle 8.9+ using `gr
 
 ## Features in this starter release
 - Arabic light interface, 114-surah index, search, font sizing.
+- A dedicated Settings screen with persistent light/dark appearance, font size, default reciter, and data controls.
 - Quran text retrieved from AlQuran Cloud API on first launch and cached in localStorage for subsequent offline reading.
 - Resume reading and save surah bookmark.
 - Audio streaming with selectable reciters (requires internet).
